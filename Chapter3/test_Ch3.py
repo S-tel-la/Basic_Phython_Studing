@@ -49,7 +49,9 @@ print(f"\nHello, {dinner_invite[0]}\nI'd like to invite you to have dinner.")
 print(f"Hello, {dinner_invite[2]}\nI'd like to invite you to have dinner.")
 print(f"Hello, {dinner_invite[-1]}\nI'd like to invite you to have dinner.")
 
-print("\nPart of the table was occupied by meteorite, so I can only invite 2 people.")
+message = "\nPart of the table was occupied by meteorite,"
+message += " so I can only invite 2 people."
+print(message)
 
 print(f"\n{dinner_invite.pop()}, I'm so sorry that I can not invite you.")
 print(f"{dinner_invite.pop()}, I'm so sorry that I can not invite you.")

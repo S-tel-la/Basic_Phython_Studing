@@ -27,7 +27,8 @@ print(dinner_message)
 name = "   Walski Showder"
 sentence = "This is a sentence, it's not a sentence, so it's a sentence."
 file_name = "python_notes.txt"
-message = f'\n{name.lstrip()} once said, "{sentence}"\tLocated in {file_name.removesuffix(".txt")}\n'
+message = f'\n{name.lstrip()} once said, "{sentence}"'
+message += f'\tLocated in {file_name.removesuffix(".txt")}\n'
 
 print(message)
 
