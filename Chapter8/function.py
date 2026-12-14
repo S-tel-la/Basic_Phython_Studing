@@ -178,18 +178,28 @@ print(user_profile)
 
 
 
+#模块，扩展名为.py的文件，包含的代码可被导入主程序
+#可以将函数储存在模块中，隐藏程序代码细节，将重心放在程序的高层逻辑上
 
+#建立pie.py模块，储存make_pie()函数
 
+import pie#导入模块，无需扩展名
 
+pie.make_pie(16, 'apple')
+pie.make_pie(12, 'chocolate', 'strawberry', 'marshmallow')
 
+#还可只导入模块中的特定函数，函数数量不限
+#from 模块名 import 函数0, 函数1, 函数2
 
+#使用as给导入的函数指定别名
+#from 模块名 import 函数名 as 别名
+from pie import make_pie as mp
 
+mp(16, 'apple')
+mp(12, 'chocolate', 'strawberry', 'marshmallow')
 
-
-
-
-
-
+#导入模块中所有函数
+#from 模块 import *
 
 
 

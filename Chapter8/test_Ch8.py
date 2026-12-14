@@ -22,7 +22,7 @@ favorite_book("Alice in Wonderland")
 # 3.调用函数制作一件默认字样的大号T恤、一件印有其它字样whatever size的T恤
 
 #example
-def make_shirt(size, character = 'I love Python'):
+def make_shirt(size, character='I love Python'):
     """说明T恤尺码与要印到T恤上的字样"""
     print(f"You ordered a {size} T-shirt printed with '{character}'.")
 
@@ -114,21 +114,65 @@ print(love_messages)
 
 
 #test5
+#三明治主理人的华丽回归
+#附加要求：
+# 1.编写函数，总接受顾客名称与三明治种类
+# 2.接受顾客在三明治中额外添加一系列食材
+# extra: 可交互
+
+#example
+
+def make_sandwich(client, sandwich_type, *extra_add):
+    """将三明治订单储存在字典中并将其返回"""
+    sandwich_order = {}
+    sandwich_order['client'] = client
+    sandwich_order['type'] = sandwich_type
+    sandwich_order['add'] = extra_add
+
+    return sandwich_order
+
+print("\nWelcome to Sandwich World!\nNow you can order your sandwich!")
+print("Remember one can only order one sandwich!")
+print("(Enter 'q' to quit)")
+
+sandwiches = ['0 salad sandwich', '1 chicken sandwich', '2 beef sandwich', 
+                '3 pork sandwich', '4 mutton sandwich' ]
+sandwich_orders = {}
+
+while True:
+    client = input("\nWhat's your name:")
+    if client == 'q':
+        break
+
+    type_question = f"We have {sandwiches}"
+    type_question += "\nYou want which kind of sandwich?"
+    type_question += "\nGive me the number"
+    type_num = input(type_question)
+    if type_num == 'q':
+        break
+    else:
+        type_num = int(type_num)
+        sandwich_type = sandwiches[type_num]
+
+    extra_add = input("\nAny food you want to add on your sandwich?")
+    if extra_add == 'q':
+        break
+
+    sandwich_orders[client] = make_sandwich(client, sandwich_type, extra_add)
+
+if sandwich_orders:   
+    print(sandwich_orders)
 
 
 
+#test6
+#非常简单！
+#附加要求：建立打印三明治的print_sandwiches函数，储存在sandwich.py中，在这调用它
 
+#example
+from sandwich import print_sandwiches as ps
 
-
-
-
-
-
-
-
-
-
-
+ps('salad sandwich', 'beef sandwich', 'chicken sandwich', 'pork sandwich')
 
 
 
