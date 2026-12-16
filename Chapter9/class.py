@@ -161,32 +161,47 @@ print(my_leaf.get_descriptive_name())
 my_leaf.battery.describe_battery()
 my_leaf.battery.get_range()
 
+#从较高的逻辑层面（而不是语法层面）思考
+#你考虑的不是 Python，而是如何使用代码来表示实际事物
+
+#对现实世界的建模方法没有对错之分
+#有些方法的效率更高，但要找出效率最高的表示法，需要一定的实践
 
 
 
+#导入类
+#和函数一样，类也可以被储存在模块中，且一个模块中可以储存多个类
+#创建car.py
+from car import Car
+#要导入一个模块中多个类时，使用from 模块 import 类1, 类2, ...
+#导入类时也可使用别名
+#如from electric_car import ElectricCar as EC
+
+my_new_car = Car('audi', 'a4', 2024)
+print(my_new_car.get_descriptive_name())
+
+my_new_car.odometer_reading = 23
+my_new_car.read_odometer()
+
+
+#还可在模块中导入模块
+#创建electric_car.py 
+
+import electric_car as ec #导入整个模块，可以给模块指定别名
+
+my_leaf = ec.ElectricCar('nissan', 'leaf', 2024)
+print(my_leaf.get_descriptive_name())
 
 
 
+#Python标准库是一组模块，在安装Python时已经包含在内
 
+from random import randint
+#randint()将两个整数作为参数，随机返回一个位于这两个整数之间（含）的整数
+#在创建与安全相关的应用程序时，不要使用random模块
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+whatever_number = randint(1, 6)
+print(whatever_number)
 
 
 
