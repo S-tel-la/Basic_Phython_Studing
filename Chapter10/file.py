@@ -65,7 +65,7 @@ contents += "I also love working with data.\n"
 #Python 只能将字符串写入文本文件，若要记录数值，需使用str()
 
 path.write_text(contents)
-#.write_txt()会在路径文件不存在时创建它
+#.write_text()会在路径文件不存在时创建它
 
 
 
