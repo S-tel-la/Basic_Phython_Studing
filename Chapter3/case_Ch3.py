@@ -1,4 +1,4 @@
-#test1
+#case1
 #建立两个列表并定制个性化消息
 #附加要求：
 # 1.列表一个用于储存你朋友的名字，一个用于储存通勤方式
@@ -16,7 +16,7 @@ print(f"Hello, {friends_name[3]}\nYou like to commute by {traffic[3]}, right?")
 
 
 
-#test2
+#case2
 #晚餐邀请
 #附加要求：
 # 1.创建一个至少三位嘉宾的列表，并编辑定制化邀约
@@ -68,7 +68,7 @@ print(dinner_invite)
 
 
 
-#test3
+#case3
 #旅游地点
 #附加要求：
 # 1.将喜欢的旅游地点储存在列表中，确保元素是乱序的，打印该列表

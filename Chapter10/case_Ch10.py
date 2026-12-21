@@ -1,4 +1,4 @@
-#test1
+#case1
 #创建你的Python学习笔记
 #附加要求：
 # 1.文件命名为learning_python.txt，总结至此学到的Python知识
@@ -36,7 +36,7 @@ print(contents)
 
 
 
-#test2
+#case2
 #访客簿
 #附加要求：用while循环提示用户输入名字，写入guest_book.txt，每条记录占一行
 
@@ -73,7 +73,7 @@ while True:
 
 
 
-#test3
+#case3
 #加法与猫狗
 #附加要求：创建while循环，让用户能够进行加法运算，避免ValueError异常
 
@@ -108,7 +108,7 @@ while True:
 
 
 
-#test4
+#case4
 #你喜欢哪个数？
 #附加要求：
 # 1.编写程序，提示初次使用的用户输入自己的名字和喜欢的数字

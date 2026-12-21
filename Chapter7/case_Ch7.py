@@ -1,4 +1,4 @@
-#test1
+#case1
 #汽车租贷、餐厅订位、10的倍数判断
 #附加要求：
 # 1.询问用户要租什么样的汽车，并打印"Let me see if I can find you a XX"
@@ -29,7 +29,7 @@ else:
 
 
 
-#test2
+#case2
 #披萨配料
 #附加要求：
 # 1.编写循环，让用户输入披萨配料，
@@ -70,7 +70,7 @@ while True:
 
 
 
-#test3
+#case3
 #三明治主理人
 #附加要求
 # 1.创建sandwich_orders列表（待完成列表），储存至少三种三明治名称

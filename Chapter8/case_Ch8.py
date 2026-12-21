@@ -1,4 +1,4 @@
-#test1
+#case1
 #编写简单函数
 #附加要求：
 # 1.编写一个名为 favorite_book() 的函数
@@ -14,7 +14,7 @@ favorite_book("Alice in Wonderland")
 
 
 
-#test2
+#case2
 #T恤制造商
 #附加要求：
 # 1.编写make_shirt()函数，包含尺码与T恤字样的形参，打印T恤尺码与字样
@@ -31,7 +31,7 @@ make_shirt(size = 'middle', character = 'Nice')
 
 
 
-#test3
+#case3
 #专辑收藏家
 #附加要求：
 # 1.编写make_album()函数，包含歌手名和专辑名、专辑中歌曲数量的形参
@@ -83,7 +83,7 @@ if albums:
 
 
 
-#test4
+#case4
 #消息发送与归档
 #附加要求：
 # 1.用列表储存一系列文本消息，将其传递给show_messages()函数
@@ -113,7 +113,7 @@ print(love_messages)
 
 
 
-#test5
+#case5
 #三明治主理人的华丽回归
 #附加要求：
 # 1.编写函数，总接受顾客名称与三明治种类
@@ -165,7 +165,7 @@ if sandwich_orders:
 
 
 
-#test6
+#case6
 #非常简单！
 #附加要求：建立打印三明治的print_sandwiches函数，储存在sandwich.py中，在这调用它
 

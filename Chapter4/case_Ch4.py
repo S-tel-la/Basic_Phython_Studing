@@ -1,4 +1,4 @@
-#test1
+#case1
 #披萨与动物
 #附加要求：
 # 1.分别用列表储存至少三种披萨、三种动物，并用for循环打印
@@ -21,7 +21,7 @@ print("Any of these animals is delicious!\n")
 
 
 
-#test2
+#case2
 #数表
 #附加要求：
 # 1.创建包含整数1~1000000的列表，打印（Ctrl + C可停止输出）
@@ -52,7 +52,7 @@ for cube in cubes:
 
 
 
-#test3
+#case3
 #你的披萨我的披萨好像不一样~
 #附加要求：
 # 1.创建test2中pizza的副本，并赋给friend_pizzas
@@ -86,7 +86,7 @@ for pizza in friend_pizzas[-2:]:
 
 
 
-#test4
+#case4
 #自助餐
 #附加要求：
 # 1.用元组储存自助餐厅的5种食品，用for循环打印

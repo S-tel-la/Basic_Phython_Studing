@@ -1,4 +1,4 @@
-#test1
+#case1
 #使用字典储存信息
 #附加要求：
 # 1.储存一个人的信息，包括名、姓、年龄、居住地，打印信息
@@ -26,7 +26,7 @@ favorite_number['phil'] = 66
 
 
 
-#test2
+#case2
 #Python字典
 #附加要求：
 # 1.建立Python字典，储存三个python编程术语及其含义
@@ -50,7 +50,7 @@ for key, value in python_dictionary.items():
 
 
 
-#test3
+#case3
 #宠物统计
 #附加要求：
 # 1.创建多个包含宠物类型、主人、居住地的统计字典

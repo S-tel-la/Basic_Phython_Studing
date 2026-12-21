@@ -1,4 +1,4 @@
-#test1
+#case1
 #餐馆
 #附加要求：
 # 1.创建Restaurant类，包含两个属性：restaurant_name 和 cuisine_type
@@ -48,7 +48,7 @@ print(my_restaurant.number_served)
 
 
 
-#test2
+#case2
 #冰淇淋店开业！
 #附加要求：
 # 1.通过Restaurant创建一个子类IceCreamStand
@@ -92,7 +92,7 @@ my_icecreamstand.describe_flavors()
 
 
 
-#test3
+#case3
 #用户登记
 #附加要求：
 # 1.创建user.py模块，储存User类
@@ -122,7 +122,7 @@ me.privileges.show_privileges()
 
 
 
-#test4
+#case4
 #访问Python 3 Module of the Week，开始探索Python标准库
 
 
