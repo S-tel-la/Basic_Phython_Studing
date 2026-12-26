@@ -29,7 +29,8 @@ file and error
 ### Chapter11
 test
 
-
+## Other
+If you want to see some projects, just check out on my homepage!
 
 
 
